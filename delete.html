@@ -49,7 +49,7 @@ footer{font-size:14px;border-top:1px solid #282d33}
 <article><section>
 <h2>앱 없이 이메일로 요청하기</h2>
 <ol>
-<li>SideGlow에 로그인한 Google 계정의 이메일 주소에서 보내 주세요.</li>
+<li>SideGlow에 로그인한 계정의 이메일 주소에서 보내 주세요.</li>
 <li>제목에 <strong>SideGlow 계정 삭제 요청</strong>을 적고, 본문에 “SideGlow 계정과 연결된 데이터 삭제를 요청합니다”라고 적어 주세요.</li>
 <li>메일 앱에서 내용을 확인하고 <strong>보내기</strong>를 누르세요. 담당자가 계정 소유 여부를 확인한 뒤 삭제 결과를 회신합니다.</li>
 </ol>
@@ -59,13 +59,14 @@ footer{font-size:14px;border-top:1px solid #282d33}
 </section>
 <section>
 <h2>앱에서 직접 삭제하기</h2>
-<p>인터넷에 연결한 상태에서 SideGlow에 로그인하세요. 화면 상단의 <strong>이용권 → 계정 삭제 → 삭제</strong>를 선택하고 같은 Google 계정으로 다시 인증하세요.</p>
+<p>인터넷에 연결한 상태에서 SideGlow에 로그인하세요. 화면 상단의 <strong>이용권 → 계정 삭제 → 삭제</strong>를 선택하고 같은 Google 계정으로 다시 인증하세요. 심사 계정은 해당 계정의 비밀번호로 다시 인증하세요.</p>
 <p>로그아웃이나 앱 제거만으로는 서버의 계정이 삭제되지 않습니다.</p>
 </section>
 <section>
 <h2>삭제되는 정보와 남는 정보</h2>
 <ul>
-<li><strong>삭제 대상</strong>은 SideGlow의 Firebase 인증 계정, 계정 식별자 해시, 최초 설치 시각과 체험 기록, 저장된 구매 토큰입니다.</li>
+<li><strong>삭제 대상</strong>은 SideGlow의 Firebase 인증 계정, 계정 식별자 해시, 계정에 연결한 체험 기록과 저장된 구매 토큰입니다.</li>
+<li><strong>중복 방지 예외</strong> · 무료 체험과 할인 중복을 막기 위해 계정과 기기에 서로 다른 가명 키를 사용합니다. 각 키별로 혜택 시작 시각과 만료 시각만 별도 보관합니다. 계정용 기록은 계정 삭제 후 90일, 기기용 기록은 마지막으로 동의하여 확인한 날부터 90일간 사용합니다. 기한이 지나면 즉시 자격 판단에서 제외하고 Firestore 자동 삭제 대상으로 지정합니다. 실제 삭제까지 추가 시간이 걸릴 수 있습니다.</li>
 <li><strong>기기 설정과 설치 식별자</strong>은 Android 설정에서 SideGlow의 앱 데이터를 지우거나 앱을 제거해 삭제할 수 있습니다.</li>
 <li><strong>Google 계정과 Google Play 결제 내역</strong>은 유지됩니다. 계정 삭제로 구매가 자동 환불되지는 않습니다.</li>
 </ul>
