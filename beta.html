@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SideGlow – 비공개 테스트 | NCH Studios</title>
+<meta name="description" content="SideGlow 비공개 테스트 참여 안내. 잠금 화면과 앱 인증 화면에서 측면 지문센서 위치에 빛을 표시하는 Android 앱입니다.">
+<meta name="theme-color" content="#070c12">
+<link rel="stylesheet" href="glow.css?v=2">
+<script src="beta.js" defer></script>
+<script src="glow.js?v=2" defer></script>
+</head>
+<body>
+<header><div class="wrap line">
+<a class="brand" href="home.html"><svg width="35" height="35" viewBox="5 4 36 40" fill="none" stroke="#55f4e1" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M34 16V32M26 14Q15 24 26 34M19 9Q3 24 19 39"/></svg>SideGlow</a>
+<nav><a href="#preview" data-t="demo"></a><a href="#join" data-t="join"></a><a href="#help" data-t="help"></a></nav>
+<label><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><select id="lang" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option></select></label>
+</div></header>
+<main>
+<section id="join"><div class="wrap">
+<strong data-t="region">대한민국 · Android 11 이상</strong>
+<h1 data-t="title">SideGlow 비공개 테스트</h1>
+<p data-t="pitch"></p><p data-t="same">세 단계 모두 같은 Google 계정을 사용해 주세요.</p>
+<ol><li><strong>01</strong><h2 data-t="group"></h2><p data-t="groupText"></p>
+<a class="action" target="_blank" rel="noopener noreferrer" href="https://groups.google.com/g/sideglow-beta-testers"><span data-t="groupBtn">그룹 가입하기</span> ↗</a></li>
+<li><strong>02</strong><h2 data-t="opt"></h2><p data-t="optText"></p>
+<a class="action" target="_blank" rel="noopener noreferrer" href="https://play.google.com/apps/testing/dev.fold.glow.play"><span data-t="optBtn">테스트 참여하기</span> ↗</a></li>
+<li><strong>03</strong><h2 data-t="install"></h2><p data-t="installText"></p>
+<a class="action" target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=dev.fold.glow.play"><span data-t="installBtn">Google Play에서 설치</span> ↗</a></li>
+</ol>
+<p data-t="request"></p>
+<a class="feedback" href="mailto:nchstudio.support@gmail.com?subject=SideGlow%20Beta"><span data-t="send">의견 보내기</span> ↗</a>
+</div></section>
+<section id="preview">
+<div class="wrap scene">
+<div class="intro">
+<div class="platform"><svg width="23" height="18" viewBox="0 0 24 20" fill="currentColor" aria-hidden="true"><path d="M1 18a11 11 0 0 1 22 0ZM6.5 9 3.8 4M17.5 9l2.7-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><g fill="#092121"><circle cx="7" cy="13" r="1.25"/><circle cx="17" cy="13" r="1.25"/></g></svg>Android 11+</div>
+<h2 class="hero"><span data-t="head"></span><br><em data-t="light"></em></h2>
+<p data-t="sub"></p>
+</div>
+<div class="stage" aria-hidden="true">
+<div class="phone"><i></i><div class="glass">
+<canvas id="silk" width="600" height="1240"></canvas>
+<div class="lens"></div>
+<svg class="lock" width="16" height="18" viewBox="0 0 20 24" fill="none" stroke="white" stroke-width="2.2"><rect x="3" y="10" width="14" height="11" rx="3"/><path d="M6 10V7a4 4 0 0 1 8 0v3"/></svg>
+<div class="time">10:08</div><div class="date" data-t="date"></div>
+<canvas id="beam" width="320" height="400"></canvas>
+<div class="bar"></div>
+</div></div>
+</div>
+<div class="swatches"><div class="caption"><span data-t="color"></span><span id="hex"></span></div><div id="colors"></div></div>
+</div>
+<div class="wrap panel">
+<div class="line"><h2 data-t="demo"></h2><div class="line playback"><output id="current"></output><button id="pause"></button></div></div>
+<div id="effects"></div>
+<p class="fine" data-t="note"></p>
+</div>
+</section>
+<section class="wrap info" id="help"><h2 data-t="help"></h2><div id="faq"></div>
+<p data-t="tip"></p><div class="contact"><span data-t="support"></span><a href="mailto:nchstudio.support@gmail.com">nchstudio.support@gmail.com ↗</a></div></section>
+</main>
+<footer><div class="line wrap"><span>© NCH Studios</span><div><a href="index.html" data-t="privacy"></a><a href="terms.html" data-t="terms"></a><a href="delete.html" data-t="delete"></a></div></div></footer>
+<noscript>조명 미리보기에는 JavaScript가 필요합니다. <a href="index.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></noscript>
+</body></html>

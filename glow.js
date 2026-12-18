@@ -123,10 +123,20 @@ function play(){
  $('pause').setAttribute('aria-label',locales[lang][paused?'play':'pause'])
 }
 $('pause').onclick=()=>{paused=!paused;play()}
+locales.ko.beta='비공개 테스트 참여하기'
+locales.en.beta='Join the closed test'
+locales.ja.beta='クローズドテストに参加'
+if(typeof betaCopy !== 'undefined'){
+ for(const [key,copy] of Object.entries(betaCopy)){
+   const faq=[...copy.questions,...locales[key].faq.slice(0,2)]
+   Object.assign(locales[key],copy,{faq})
+ }
+}
 function language(key){
  lang=key;document.documentElement.lang=key;$('lang').value=key
- const l=locales[key];document.title='SideGlow – '+l.head+' '+l.light+' | NCH Studios'
+ const l=locales[key];document.title=l.title || 'SideGlow – '+l.head+' '+l.light+' | NCH Studios'
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=l[el.dataset.t])
+ document.querySelectorAll('a[href^="beta.html"],a[href^="home.html"]').forEach(a=>a.search='?lang='+key)
  $('faq').replaceChildren()
  for(const [question,answer] of l.faq){
    const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p')
@@ -135,6 +145,7 @@ function language(key){
  l.colors.forEach((name,i)=>$('colors').children[i].setAttribute('aria-label',name));play()
 }
 $('lang').onchange=e=>language(e.target.value)
-language(navigator.language.startsWith('ja')?'ja':navigator.language.startsWith('en')?'en':'ko')
+const requested=new URLSearchParams(location.search).get("lang")
+language(Object.hasOwn(locales,requested)?requested:navigator.language.startsWith('ja')?'ja':navigator.language.startsWith('en')?'en':'ko')
 show()
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;play()}).observe($('beam'))
